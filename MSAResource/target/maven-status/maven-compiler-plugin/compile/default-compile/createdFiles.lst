@@ -1,0 +1,10 @@
+ejb\ProductBean.class
+com\mycompany\msaresource\service\package-info.class
+entity\Product.class
+com\mycompany\msaresource\config\BootStrap.class
+com\mycompany\msaresource\config\Producers.class
+com\mycompany\msaresource\config\CrossOriginResourceSharingFilter.class
+com\mycompany\msaresource\service\HealthCheckService.class
+com\mycompany\msaresource\service\ExampleService.class
+service\ProductService.class
+ejb\ProductBeanLocal.class

@@ -1,0 +1,12 @@
+com\mycompany\msaclient\config\BootStrap.class
+com\servlet\productServlet$1.class
+com\mycompany\msaclient\service\ExampleService.class
+com\mycompany\msaclient\config\Producers.class
+com\mycompany\msaclient\service\package-info.class
+client\ProductClient.class
+com\mycompany\msaclient\service\HealthCheckService.class
+com\servlet\productServlet.class
+com\servlet\helloServlet.class
+model\Product.class
+com\mycompany\msaclient\config\CrossOriginResourceSharingFilter.class
+client\exampleClient.class
